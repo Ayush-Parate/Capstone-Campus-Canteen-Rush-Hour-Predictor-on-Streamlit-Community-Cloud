@@ -1,0 +1,5 @@
+Model,CV Accuracy,CV Accuracy Std,CV Macro F1,CV Log Loss,Test Accuracy,Test Macro F1,Test Log Loss
+Gradient Boosting,0.7969,0.0383,0.8006,0.5182,0.8187,0.8218,0.4884
+Random Forest,0.7891,0.0305,0.7915,0.6062,0.8125,0.8155,0.5797
+Logistic Regression,0.7812,0.028,0.7843,0.5205,0.8,0.804,0.5155
+MLP Neural Network,0.7797,0.0472,0.7827,0.591,0.7812,0.7838,0.681

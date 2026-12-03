@@ -1,0 +1,51 @@
+{
+  "total_rows": 800,
+  "class_counts": {
+    "Medium": 313,
+    "Low": 262,
+    "High": 225
+  },
+  "best_model": "Gradient Boosting",
+  "results": [
+    {
+      "Model": "Logistic Regression",
+      "CV Accuracy": 0.7812,
+      "CV Accuracy Std": 0.028,
+      "CV Macro F1": 0.7843,
+      "CV Log Loss": 0.5205,
+      "Test Accuracy": 0.8,
+      "Test Macro F1": 0.804,
+      "Test Log Loss": 0.5155
+    },
+    {
+      "Model": "Random Forest",
+      "CV Accuracy": 0.7891,
+      "CV Accuracy Std": 0.0305,
+      "CV Macro F1": 0.7915,
+      "CV Log Loss": 0.6062,
+      "Test Accuracy": 0.8125,
+      "Test Macro F1": 0.8155,
+      "Test Log Loss": 0.5797
+    },
+    {
+      "Model": "Gradient Boosting",
+      "CV Accuracy": 0.7969,
+      "CV Accuracy Std": 0.0383,
+      "CV Macro F1": 0.8006,
+      "CV Log Loss": 0.5182,
+      "Test Accuracy": 0.8187,
+      "Test Macro F1": 0.8218,
+      "Test Log Loss": 0.4884
+    },
+    {
+      "Model": "MLP Neural Network",
+      "CV Accuracy": 0.7797,
+      "CV Accuracy Std": 0.0472,
+      "CV Macro F1": 0.7827,
+      "CV Log Loss": 0.591,
+      "Test Accuracy": 0.7812,
+      "Test Macro F1": 0.7838,
+      "Test Log Loss": 0.681
+    }
+  ]
+}
